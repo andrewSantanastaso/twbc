@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────────────────────
+#  Monthly keep-alive commit.
+#
+#  GitHub disables scheduled workflows (like rss-watch.yml) after
+#  60 days with no activity in the repo. That happened in Nov 2026:
+#  RSS Watch went quiet and three episodes never reached the site.
+#
+#  Once a month this job re-fetches the feed and commits the
+#  refreshed src/data/episodes.json (the build's offline fallback),
+#  so the commit is useful as well as keeping the repo active.
+#  If the feed hasn't changed, it updates .github/keepalive instead,
+#  so there is always exactly one small commit per month.
+#
+#  Cost: one Netlify build a month (the push triggers a deploy).
+# ─────────────────────────────────────────────────────────────
+
+name: Monthly keep-alive
+
+on:
+  schedule:
+    # 1st of every month, 15:00 UTC (outside the Monday episode window).
+    - cron: '0 15 1 * *'
+  workflow_dispatch:
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Refresh the committed episode fallback
+        # fetch-feed.mjs only uses Node built-ins, so no npm install.
+        # A failed fetch is fine: we still make the keep-alive commit.
+        run: node scripts/fetch-feed.mjs || echo "Feed fetch failed; keep-alive commit only."
+
+      - name: Commit and push
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet -- src/data/episodes.json; then
+            date -u +%Y-%m-%dT%H:%M:%SZ > .github/keepalive
+            git add .github/keepalive
+            msg="Keep-alive: monthly activity so scheduled workflows stay enabled"
+          else
+            git add src/data/episodes.json
+            msg="Refresh episode fallback from RSS (monthly keep-alive)"
+          fi
+
+          git commit -m "$msg"
+          # Decap CMS may have committed since checkout.
+          git pull --rebase origin main
+          git push origin HEAD:main
