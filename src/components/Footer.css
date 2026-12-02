@@ -11,7 +11,7 @@
 .foot__logo { width: 46px; height: 46px; }
 .foot__name { font-family: var(--font-display); font-size: 20px; font-weight: 600; color: var(--ink); }
 .foot__tag { font-size: 11px; letter-spacing: 0.26em; text-transform: uppercase; color: var(--berry); }
-.foot__links { display: flex; gap: 24px; }
+.foot__links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
 .foot__links a { font-size: 14px; color: var(--ink-soft); transition: color .15s; }
 .foot__links a:hover { color: var(--berry); }
 .foot__social { display: flex; gap: 16px; margin-top: 28px; }
