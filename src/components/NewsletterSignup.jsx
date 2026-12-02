@@ -33,7 +33,7 @@ export default function NewsletterSignup({ variant = 'band' }) {
         <button className="btn" type="submit">Sign me up</button>
       </div>
       <p className="nl-form__fine">
-        About one email a month. No spam, no spoilers in the subject line, unsubscribe anytime.
+        One email per new episode, plus the monthly TBR. No spam, no spoilers in the subject line, unsubscribe anytime.
       </p>
     </form>
   );
@@ -45,10 +45,10 @@ export default function NewsletterSignup({ variant = 'band' }) {
       <div className="wrap nl-band__inner">
         <div>
           <p className="eyebrow">The newsletter</p>
-          <h2>Get the TBR in your inbox</h2>
+          <h2>New episodes, straight to your inbox</h2>
           <p className="nl-band__lead">
-            Next month's reading list, new episodes, and the occasional unhinged
-            opinion that didn't make the edit.{' '}
+            An email every time a new episode drops, next month's reading list,
+            and the occasional unhinged opinion that didn't make the edit.{' '}
             <Link to="/newsletter">More about it</Link>
           </p>
         </div>

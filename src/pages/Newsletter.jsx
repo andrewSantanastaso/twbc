@@ -14,7 +14,7 @@ export default function Newsletter() {
     <>
       <Seo
         title="Newsletter"
-        description="The Trigger Warnings Book Club newsletter: next month's reading list, new episodes, and bonus hot takes, about once a month."
+        description="The Trigger Warnings Book Club newsletter: next month's reading list, an email for every new episode, plus next month's reading list."
         path="/newsletter"
       />
       <section className="about-hero">
@@ -31,14 +31,14 @@ export default function Newsletter() {
               <p>
                 Thanks for signing up! If you haven't already, click the confirmation
                 link we just emailed you (check spam if it's hiding). Then you're all set
-                for next month's TBR.
+                for the next episode.
               </p>
             ) : (
               <>
                 <p>
-                  About once a month, CJ and Holly send out the next month's reading list
-                  so you can read along before the episodes drop, plus a roundup of
-                  what's new on the show.
+                  Every time a new episode drops, you get an email with the book, the
+                  link, and a heads-up on what we're reading next. Once a month there's
+                  the full reading list too, so you can read along before we talk about it.
                 </p>
                 <p>
                   Occasionally there's a bonus: a hot take that didn't survive the edit,
