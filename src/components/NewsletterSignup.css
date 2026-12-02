@@ -21,3 +21,4 @@
 .nl-form .nl-form__fine { margin-top: 10px; font-size: 13px; color: var(--ink-soft); }
 
 @media (max-width: 800px) { .nl-band__inner { grid-template-columns: 1fr; gap: 24px; } }
+.nl-form .nl-form__error { margin-top: 10px; font-size: 14px; color: var(--berry-dk); }
