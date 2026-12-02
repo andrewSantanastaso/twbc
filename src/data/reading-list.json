@@ -1,5 +1,127 @@
 [
   {
+    "month": "December 2026",
+    "order": "2026-12",
+    "intro": "",
+    "books": [
+      {
+        "title": "Chasing Smoke",
+        "author": "Piper Rayne",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1789749600i/250157993.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "Christmas Staycation",
+        "author": "Meghan Quinn",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1783804969i/243618940.jpg",
+        "note": "December Bookclub Pick"
+      },
+      {
+        "title": "Empire of Storms",
+        "author": "Sarah J. Maas",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1676979605i/76713323.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "Faking Seasons Bright",
+        "author": "K.M. Gillis",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1785781625i/242759331.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "Holiday Romance",
+        "author": "Catherine Walsh",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1657109678i/61401417.jpg",
+        "note": "Holly"
+      },
+      {
+        "title": "Mistletoe & Mishigas",
+        "author": "M.A. Wardell",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1704188813i/137944656.jpg",
+        "note": "Holly"
+      },
+      {
+        "title": "O Goalie Night",
+        "author": "K.M. Gillis",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1726227521i/217162052.jpg",
+        "note": "Holly"
+      },
+      {
+        "title": "Tourist Season",
+        "author": "Brynne Weaver",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1744773411i/231299870.jpg",
+        "note": "Holly"
+      }
+    ]
+  },
+  {
+    "month": "August 2026",
+    "order": "2026-08",
+    "intro": "",
+    "books": [
+      {
+        "title": "The Four Horseman: War",
+        "author": "Laura Thalassa",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1682385004i/125311382.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "Game On",
+        "author": "Navessa Allen",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1759614724i/240382002.jpg",
+        "note": "Holly"
+      },
+      {
+        "title": "The Hotel Nantucket",
+        "author": "Elin Hilderbrand",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1634954735i/59227941.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "Kiss of the Basilisk",
+        "author": "Lindsay Straube",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742495879i/219542918.jpg",
+        "note": "August Bookclub Pick"
+      },
+      {
+        "title": "Lucky Girl Summer",
+        "author": "Morgan Elizabeth",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1777309920i/251533007.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "More Than Friends",
+        "author": "Kat Singleton",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1761931023i/234463443.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "Rules for the Summer",
+        "author": "Meghan Quinn",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1767812627i/243359903.jpg",
+        "note": "CJ"
+      },
+      {
+        "title": "S'more of You",
+        "author": "Tessa Bailey",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1777236912i/251499981.jpg",
+        "note": "Holly"
+      },
+      {
+        "title": "Twisting Fates",
+        "author": "Leigh Creek",
+        "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1766097704i/245483013.jpg",
+        "note": "Holly"
+      },
+      {
+        "title": "The Witcher: The Last Wish",
+        "author": "Andrzej Sapkowski",
+        "cover": "https://www.hachettebookgroup.com/wp-content/uploads/2026/02/9780316452465.jpg",
+        "note": "Holly"
+      }
+    ]
+  },
+  {
     "month": "July 2026",
     "order": "2026-07",
     "intro": "",
