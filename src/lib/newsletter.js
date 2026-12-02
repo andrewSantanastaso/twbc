@@ -12,7 +12,7 @@
 // so the site is safe to deploy before the Kit account exists.
 //
 // The form ID is not a secret: it is visible in any Kit embed.
-export const KIT_FORM_ID = '';
+export const KIT_FORM_ID = '10275947';
 
 export const newsletterEnabled = KIT_FORM_ID !== '';
 export const kitFormAction = `https://app.kit.com/forms/${KIT_FORM_ID}/subscriptions`;
