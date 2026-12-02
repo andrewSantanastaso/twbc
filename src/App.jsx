@@ -9,6 +9,7 @@ import Episodes from './pages/Episodes';
 import ReadingList from './pages/ReadingList';
 import About from './pages/About';
 import Contact from './pages/Contact';
+import Newsletter from './pages/Newsletter';
 
 function ScrollTop() {
   const { pathname } = useLocation();
@@ -29,6 +30,7 @@ export default function App() {
             <Route path="/reading-list" element={<ReadingList />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/newsletter" element={<Newsletter />} />
           </Routes>
         </main>
         <Footer />

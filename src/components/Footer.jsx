@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { ScytheRule } from "./Scythe";
+import { newsletterEnabled } from "../lib/newsletter";
 import "./Footer.css";
 
 export default function Footer() {
@@ -18,6 +19,7 @@ export default function Footer() {
           <nav className="foot__links" aria-label="Footer">
             <Link to="/episodes">Episodes</Link>
             <Link to="/reading-list">Reading list</Link>
+            {newsletterEnabled && <Link to="/newsletter">Newsletter</Link>}
             <Link to="/about">About</Link>
             <Link to="/contact">Contact</Link>
           </nav>
